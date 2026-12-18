@@ -49,7 +49,8 @@ const locations: Record<LocationKey, LocationInfo> = {
     phones: ["0765- 828288"],
     mapSrc:
       "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4068.038657368876!2d18.04833100611805!3d59.34932516386402!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x465f9d724ef405ef%3A0xba83e55580836315!2sYnglingagatan%209%2C%20113%2047%20Stockholm!5e0!3m2!1sen!2sse!4v1757644789600!5m2!1sen!2sse",
-    isActive: true,
+    // Temporarily inactive: set this back to true when the Haga outlet reopens.
+    isActive: false,
     openingTimes: {
       weekDays: "11:00 - 14:00, 17:00 - 21:00",
       saturday: "Stängt",
